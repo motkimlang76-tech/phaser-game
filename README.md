@@ -1,29 +1,40 @@
 # Coin Climber
 
-A relaxing web platformer built with Phaser and Vite.
+A relaxing web platformer built with **Phaser 4**, **TypeScript**, and **Vite**.
 
-Play online: [phaser-game-khaki.vercel.app](https://phaser-game-khaki.vercel.app)
+Play online: https://phaser-game-khaki.vercel.app/
 
-![Coin Climber screenshot](screenshot.png)
+<p>
+  <img src="./screenshot.png" alt="Coin Climber screenshot" width="49%" />
+  <img src="./public/readme/level-3.png" alt="Coin Climber gameplay (Level 3)" width="49%" />
+</p>
 
 ## About
 
 Coin Climber is a small platformer where the goal is simple:
 
-- move through each level
-- collect enough coins
-- unlock the exit
-- avoid hazards and enemies
+- Move through each level
+- Collect enough coins
+- Unlock the exit
+- Avoid hazards and roaming enemies
 
 The project was built step by step and now includes:
 
 - 4 playable levels
-- moving platforms
-- checkpoints
-- walking enemies
-- sound effects
-- saved level progress
-- main menu and victory screen
+- Coin-gated exits + clear objective UI
+- Checkpoints
+- Moving platforms
+- Patrol enemies
+- Sound effects + mute toggle
+- Saved level progress (localStorage)
+- Main menu + victory screen
+
+## Gameplay systems (tech highlights)
+
+- **Custom platformer movement** (gravity, jump buffering, and coyote time)
+- **Data-driven levels** defined in code
+- **State persistence** for unlocked levels across sessions
+- **Procedural SFX** (simple synth sounds)
 
 ## Controls
 
@@ -63,7 +74,8 @@ npm run build
 
 - `src/game/scenes`: game scenes such as menu, gameplay, and ending screen
 - `src/game/levels.ts`: level layouts and gameplay data
-- `src/game/sfx.ts`: simple procedural sound effects
+- `src/game/progress.ts`: unlock + progress persistence helpers
+- `src/game/sfx.ts`: procedural sound effects + mute toggle
 - `src/game/visuals.ts`: shared colors and background visuals
 
 ## Deploy
