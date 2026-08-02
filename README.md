@@ -5,7 +5,7 @@ A relaxing web platformer built with **Phaser 4**, **TypeScript**, and **Vite**.
 Play online: https://phaser-game-khaki.vercel.app/
 
 <p>
-  <img src="./screenshot.png" alt="Coin Climber screenshot" width="49%" />
+  <img src="./screenshot.png" alt="Coin Climber screenshot" width="49%" /> </b>
   <img src="./public/readme/level-3.png" alt="Coin Climber gameplay (Level 3)" width="49%" />
 </p>
 
